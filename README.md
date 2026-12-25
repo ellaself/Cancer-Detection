@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NeuroVision
 Research-only brain MRI classification starter. Not a diagnostic tool.
 
@@ -22,3 +23,7 @@ Training saves `models/classifier.pt`. The validation score is exploratory, not 
 - Spatial measurements, reporting, FastAPI and React
 
 The latter components are placeholders, not implemented features.
+=======
+# Cancer-Detection
+AI detrection for MRI scans of Brain Tumors 
+>>>>>>> 5860852141181e42963d80cbc7cf829448e0a7a6

@@ -1,0 +1,186 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Brain Tumor MRI Dataset | Kaggle</title>
+  <meta charset="utf-8" />
+    <meta name="robots" content="index, follow" />
+  <meta name="description" content="A dataset for classify brain tumors" />
+    <meta name="keywords" content="cancer,image,health,deep learning,multiclass classification,medicine,transfer learning" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0">
+  <meta name="theme-color" content="#008ABC" />
+  <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" type="text/javascript">
+    window["pageRequestStartTime"] = 1798226112596;
+    window["pageRequestEndTime"] = 1798226112604;
+    window["pageUserIsAnonymous"] = true;
+    window["initialPageLoadStartTime"] = new Date().getTime();
+  </script>
+  <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" id="gsi-client" src="https://accounts.google.com/gsi/client" async defer></script>
+  <script nonce="kq0nVoQZcLEOwMImn4b8Qw==">window.KAGGLE_JUPYTERLAB_PATH = "/static/assets/jupyterlab-v4/jupyterlab-index-3a468f2a9bab3401.html";</script>
+  <link rel="preconnect" href="https://www.google-analytics.com" crossorigin="anonymous" /><link rel="preconnect" href="https://stats.g.doubleclick.net" /><link rel="preconnect" href="https://storage.googleapis.com" /><link rel="preconnect" href="https://apis.google.com" />
+  <link href="/static/images/favicon-new.ico" rel="shortcut icon" type="image/x-icon" id="dynamic-favicon" />
+  <link href="/static/images/kaggle-k-gradient-192.png" rel="apple-touch-icon" sizes="192x192" />
+  <link rel="manifest" href="/static/json/manifest.json" crossorigin="use-credentials">
+
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Roboto+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="preload" as="style" />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Symbols:FILL,wght@0..1,200..700&display=block"
+    rel="preload" as="style" />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Roboto+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" media="print" id="async-google-font-1" />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Symbols:FILL,wght@0..1,200..700&display=block"
+    rel="stylesheet" media="print" id="async-google-font-2" />
+  <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" type="text/javascript">
+    const styleSheetIds = ["async-google-font-1", "async-google-font-2"];
+    styleSheetIds.forEach(function (id) {
+      document.getElementById(id).addEventListener("load", function() {
+        this.media = "all";
+      });
+    });
+  </script>
+
+    <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" id="site-wide-recaptcha"
+      src="https://www.google.com/recaptcha/enterprise.js?render=6LcVUOAUAAAAAP8nMSGuW46uJC5Zf6-PCYKN5xxv" async defer></script>
+    <style>.grecaptcha-badge { visibility: hidden; }</style>
+
+    <link rel="canonical" href="https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset" />
+    <link rel="stylesheet" type="text/css" href="/static/assets/app.css?v=9f6626fa2e90d3fe" />
+
+  
+    
+ 
+      <script nonce="kq0nVoQZcLEOwMImn4b8Qw==">
+        try{(function(a,s,y,n,c,h,i,d,e){d=s.createElement("style");
+        d.appendChild(s.createTextNode(""));s.head.appendChild(d);d=d.sheet;
+        y=y.map(x => d.insertRule(x + "{ opacity: 0 !important }"));
+        h.start=1*new Date;h.end=i=function(){y.forEach(x => x<d.cssRules.length ? d.deleteRule(x) : {})};
+        (a[n]=a[n]||[]).hide=h;setTimeout(function(){i();h.end=null},c);h.timeout=c;
+        })(window,document,['.site-header-react__nav'],'dataLayer',2000,{'GTM-52LNT9S':true});}catch(ex){}
+    </script>
+    <script nonce="kq0nVoQZcLEOwMImn4b8Qw==">
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-T7QHS60L4Q', {
+            'optimize_id': 'GTM-52LNT9S',
+            'displayFeaturesTask': null,
+            'send_page_view': false,
+            'content_group1': 'Datasets',
+            'user_properties': {
+                'logged_in': false,
+            }
+        });
+    </script>
+    <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" async src="https://www.googletagmanager.com/gtag/js?id=G-T7QHS60L4Q"></script>
+
+
+  
+    
+    <meta property="og:url" content="https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset" />
+    <meta property="og:title" content="Brain Tumor MRI Dataset" />
+    <meta property="og:description" content="A dataset for classify brain tumors" />
+    <meta property="og:type" content="website" />
+    <meta property="fb:app_id" content="2665027677054710" />
+
+        <meta property="og:image" content="https://storage.googleapis.com/kaggle-datasets-images/1608934/2645886/44583c7826d1bdea68598f0eef8e6cfc/dataset-card.jpg?t=2021-09-25-22-03-08" />
+        <meta property="twitter:image" content="https://storage.googleapis.com/kaggle-datasets-images/1608934/2645886/44583c7826d1bdea68598f0eef8e6cfc/dataset-card.jpg?t=2021-09-25-22-03-08" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@kaggledatasets" />
+
+
+
+
+  <meta name="twitter:site" content="@Kaggle" /> 
+  
+    
+    <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" type="application/ld+json">{"@context":"http://schema.org/","@type":"Dataset","name":"Brain Tumor MRI Dataset","description":"# Overview\nA brain tumor is an abnormal growth of cells within the brain. Due to the rigid structure of the skull, any abnormal growth can increase intracranial pressure and potentially lead to severe neurological damage. Early detection and accurate classification of brain tumors are critical for selecting appropriate treatment strategies and improving patient outcomes.\n\nThis dataset is designed to support research in medical image analysis and deep learning–based brain tumor classification using MRI scans.\n\n# Dataset Description\nThe dataset contains 7,200 human brain MRI images categorized into four classes:\n- Glioma\n- Meningioma\n- Pituitary tumor\n- No tumor\n\nThe dataset is structured into training and testing sets with balanced class distributions.\n\n# Dataset Structure\n\n```\nTraining/\n    glioma/        (1400 images)\n    meningioma/    (1400 images)\n    pituitary/     (1400 images)\n    notumor/       (1400 images)\n\nTesting/\n    glioma/        (400 images)\n    meningioma/    (400 images)\n    pituitary/     (400 images)\n    notumor/       (400 images)\n```\n\n# Data Sources\nThis dataset is a curated combination of the following publicly available datasets: \n- [figshare brain MRI dataset](https://figshare.com/articles/dataset/brain_tumor_dataset/1512427)\n- [SARTAJ dataset](https://www.kaggle.com/sartajbhuvaji/brain-tumor-classification-mri)\n- [Br35H dataset](https://www.kaggle.com/datasets/ahmedhamada0/brain-tumor-detection?select=no)\n\nImages in the no tumor class were sourced from the Br35H dataset.\n\nDuring dataset preparation, inconsistencies were observed in the glioma class of the SARTAJ dataset. To improve label reliability, those images were removed and replaced with verified glioma images from the figshare dataset.\n\n\n# Version 2 Updates\n- Removed duplicate images\n- Balanced classes (1400 training / 400 testing per class)\n- Eliminated overlap between training and testing sets to prevent data leakage\n\n# Note\n- Image sizes vary across the dataset.\n- Preprocessing steps such as resizing, normalization, and margin removal ([sample code](https://github.com/masoudnick/Brain-Tumor-MRI-Classification/blob/main/Preprocessing.py)) are recommended before training models.\n- Proper preprocessing can significantly improve model performance.\n\nIf you find this dataset useful for your research, please consider upvoting it. Feedback and suggestions are welcome. ❤️","url":"https://www.kaggle.com/masoudnickparvar/brain-tumor-mri-dataset","version":2,"keywords":["subject, health and fitness, health, health conditions, cancer","data type, image","subject, health and fitness, health","technique, deep learning","task, multiclass classification","subject, health and fitness, health, medicine","technique, transfer learning"],"license":{"@type":"CreativeWork","name":"Attribution 4.0 International (CC BY 4.0)","url":"https://creativecommons.org/licenses/by/4.0/"},"identifier":["1608934"],"includedInDataCatalog":{"@type":"DataCatalog","name":"Kaggle","url":"https://www.kaggle.com"},"creator":{"@type":"Person","name":"Masoud Nickparvar","url":"https://www.kaggle.com/masoudnickparvar","image":"https://storage.googleapis.com/kaggle-avatars/thumbnails/6450724-kg.jpg?t=2026-07-24-15-37-27"},"distribution":[{"@type":"DataDownload","requiresSubscription":true,"encodingFormat":"zip","fileFormat":"zip","contentUrl":"https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset/download?datasetVersionNumber=2","contentSize":"164670110 bytes"}],"commentCount":20,"dateModified":"2026-02-13T19:25:36.413Z","discussionUrl":"https://www.kaggle.com/masoudnickparvar/brain-tumor-mri-dataset/discussion","alternateName":"A dataset for classify brain tumors","isAccessibleForFree":true,"thumbnailUrl":"https://storage.googleapis.com/kaggle-datasets-images/1608934/2645886/44583c7826d1bdea68598f0eef8e6cfc/dataset-card.jpg?t=2021-09-25-22-03-08","interactionStatistic":[{"@type":"InteractionCounter","interactionType":"http://schema.org/CommentAction","userInteractionCount":20},{"@type":"InteractionCounter","interactionType":"http://schema.org/DownloadAction","userInteractionCount":228144},{"@type":"InteractionCounter","interactionType":"http://schema.org/ViewAction","userInteractionCount":976591},{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":1568}]}</script>
+
+
+  
+    
+
+  
+    
+
+
+
+    <script nonce="kq0nVoQZcLEOwMImn4b8Qw==">window['useKaggleAnalytics'] = true;</script>
+
+  <script id="gapi-target" nonce="kq0nVoQZcLEOwMImn4b8Qw==" src="https://apis.google.com/js/api.js" defer
+    async></script>
+  <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" src="/static/assets/runtime.js?v=52e631647bf33e60"></script>
+  <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" src="/static/assets/vendor.js?v=64fffe71e00d1ce7"></script>
+  <script nonce="kq0nVoQZcLEOwMImn4b8Qw==" src="/static/assets/app.js?v=4307201da1b3c558"></script>
+</head>
+<body>
+  <div id="root">
+    
+
+
+
+
+
+
+
+
+<script nonce="kq0nVoQZcLEOwMImn4b8Qw==" type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+    jax: ['input/TeX', 'output/SVG'],
+    "HTML-CSS": {
+    preferredFont: "TeX",
+    availableFonts: ["STIX", "TeX"],
+    linebreaks: {
+    automatic: true
+    },
+    EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+    inlineMath: [["\\(", "\\)"], ["\\\\(", "\\\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    ignoreClass: "tex2jax_ignore|dno"
+    },
+    TeX: {
+    noUndefined: {
+    attributes: {
+    mathcolor: "red",
+    mathbackground: "#FFEEEE",
+    mathsize: "90%"
+    }
+    }
+    },
+    Macros: {
+    href: "{}"
+    },
+    skipStartupTypeset: true,
+    messageStyle: "none",
+    extensions: ["Safe.js"],
+    });
+</script>
+<script type="text/javascript" nonce="kq0nVoQZcLEOwMImn4b8Qw==">
+  window.addEventListener("DOMContentLoaded", () => {
+    const head = document.getElementsByTagName("head")[0];
+    const lib = document.createElement("script");
+    lib.type = "text/javascript";
+    // Always use the production asset in local dev, which is served from GCS. We tried to proxy and / or serve this
+    // in a better way in localhost, but it didn't work out. See b/328073416#comment8 for details.
+    const forceProdHost = window.location.hostname === "localhost";
+    lib.src = `${forceProdHost ? "https://www.kaggle.com" : ""}/static/mathjax/2.7.9/MathJax.js?config=TeX-AMS_SVG`;
+    head.appendChild(lib);
+  });
+</script>
+
+
+
+
+
+
+
+  </div>
+</body>
+</html>
