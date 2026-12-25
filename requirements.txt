@@ -1,0 +1,10 @@
+torch>=2.2
+torchvision>=0.17
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-learn
+jupyter
+pillow
+pytest
